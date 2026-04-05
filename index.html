@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สำนักศาสนศึกษาวัดมัชฌิมาวาส</title>
+    <meta name="description" content="สำนักศาสนศึกษาวัดมัชฌิมาวาส — สืบสานพระสัทธรรม สร้างศาสนทายาทผู้ทรงความรู้และคุณธรรม">
+
+    <!-- ✅ Preconnect ก่อน load fonts เพื่อความเร็ว -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Google Fonts: Trirong (Heading) & Maitree (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Maitree:wght@300;400;600&family=Trirong:wght@300;400;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===================================================
+     COMPONENT: Navigation
+     แก้เมนูได้ที่ components/nav.html
+     =================================================== -->
+<nav class="fixed w-full z-50 bg-white/90 backdrop-blur shadow-sm border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <div class="flex items-center space-x-4">
+            <img src="assets/images/logo2.png"
+                 alt="โลโก้สำนักศาสนศึกษาวัดมัชฌิมาวาส"
+                 class="w-14 h-14 object-contain"
+                 onerror="this.src='https://via.placeholder.com/60?text=Logo'">
+            <div>
+                <h1 class="text-lg font-bold leading-none text-brown">สำนักศาสนศึกษา</h1>
+                <p class="text-xs text-stone-500">วัดมัชฌิมาวาส</p>
+            </div>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#home"       class="nav-link">หน้าแรก</a>
+            <a href="#about"      class="nav-link">ข้อมูลสำนักเรียน</a>
+            <a href="#academics"  class="nav-link">หลักสูตร</a>
+            <a href="#resources"  class="nav-link">คลังความรู้</a>
+            <a href="#activities" class="nav-link">กิจกรรม</a>
+            <a href="#contact"    class="nav-link text-brick">ติดต่อเรา</a>
+        </div>
+        <button id="mobile-menu-btn" class="md:hidden" aria-label="เปิดเมนู">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+        </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gold/10 px-4 py-3 space-y-3 font-medium">
+        <a href="#home"       class="block nav-link">หน้าแรก</a>
+        <a href="#about"      class="block nav-link">ข้อมูลสำนักเรียน</a>
+        <a href="#academics"  class="block nav-link">หลักสูตร</a>
+        <a href="#resources"  class="block nav-link">คลังความรู้</a>
+        <a href="#activities" class="block nav-link">กิจกรรม</a>
+        <a href="#contact"    class="block nav-link text-brick">ติดต่อเรา</a>
+    </div>
+</nav>
+
+
+<!-- ===================================================
+     SECTION: Home (Hero)
+     =================================================== -->
+<section id="home" class="pt-24">
+    <!-- Banner -->
+    <div class="relative w-full h-[500px] placeholder-image overflow-hidden bg-stone-200">
+        <div class="z-10 text-center px-4">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4 text-dark-brown">สำนักศาสนศึกษาวัดมัชฌิมาวาส</h2>
+            <p class="text-xl text-stone-700 max-w-2xl mx-auto">สืบสานพระสัทธรรม สร้างศาสนทายาทผู้ทรงความรู้และคุณธรรม</p>
+            <div class="mt-8">
+                <a href="#academics"
+                   class="bg-gold hover:bg-yellow-600 text-white px-8 py-3 rounded-md transition font-semibold">
+                    ดูหลักสูตรการศึกษา
+                </a>
+            </div>
+        </div>
+        <div class="absolute inset-0 opacity-20 flex items-center justify-center text-8xl font-bold italic">
+            [ ภาพแบนเนอร์บรรยากาศวัด ]
+        </div>
+    </div>
+
+    <!-- Quote -->
+    <div class="max-w-4xl mx-auto section-padding text-center">
+        <div class="text-gold text-5xl mb-4 italic">"</div>
+        <h3 class="text-2xl md:text-3xl font-medium italic text-stone-800 leading-relaxed">
+            "การศึกษาพระปริยัติธรรม คือรากแก้วของพระพุทธศาสนา <br>
+            หากรากแก้วมั่นคง พระสัทธรรมก็ย่อมเจริญงอกงามไพบูลย์"
+        </h3>
+        <p class="mt-6 text-brown font-semibold">— โอวาทเจ้าสำนักเรียนวัดมัชฌิมาวาส —</p>
+    </div>
+
+    <!-- News & Stats -->
+    <div class="bg-white py-16 border-y border-gold/10">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12">
+            <!-- ข่าวรับสมัคร — แก้ไขข้อความที่นี่ -->
+            <div>
+                <h3 class="text-2xl font-bold mb-6 border-l-4 border-gold pl-3">ข่าวประกาศรับสมัครนักเรียนใหม่</h3>
+                <div class="space-y-4">
+                    <div class="p-4 bg-cream rounded border-l-4 border-brick">
+                        <span class="text-xs font-bold text-brick uppercase tracking-widest">แผนกธรรม-บาลี</span>
+                        <h4 class="text-lg font-bold mt-1">เปิดรับสมัครนักเรียนใหม่ ประจำปีการศึกษา ๒๕๖๗</h4>
+                        <p class="text-sm text-stone-600 mt-1">ตั้งแต่วันนี้ถึง ๓๐ พฤษภาคม ๒๕๖๗ ณ สำนักงานเลขานุการ</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- สถิติ — แก้ไขตัวเลขที่นี่ -->
+            <div>
+                <h3 class="text-2xl font-bold mb-6 border-l-4 border-gold pl-3">สถิติความสำเร็จทางการศึกษา</h3>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="card p-6 text-center">
+                        <div class="text-4xl font-bold text-gold mb-2">๘๕</div>
+                        <p class="text-sm font-semibold">ผู้สอบไล่ได้ (ประโยค ๑-๙)</p>
+                        <p class="text-xs text-stone-400 mt-1">ปีล่าสุด</p>
+                    </div>
+                    <div class="card p-6 text-center">
+                        <div class="text-4xl font-bold text-gold mb-2">๑๒๐</div>
+                        <p class="text-sm font-semibold">นักเรียนแผนกธรรม</p>
+                        <p class="text-xs text-stone-400 mt-1">รวมทุกระดับชั้น</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================================
+     SECTION: About
+     =================================================== -->
+<section id="about" class="section-padding max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-brown inline-block border-b-2 border-gold pb-2 uppercase tracking-wide">
+            ข้อมูลสำนักเรียน
+        </h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="h-[400px] placeholder-image rounded-lg shadow-lg">[ ภาพประวัติวัด/สำนักเรียน ]</div>
+        <div class="space-y-6">
+            <div>
+                <h3 class="text-2xl font-bold text-brick mb-2">ประวัติความเป็นมา</h3>
+                <p class="leading-relaxed text-stone-700 text-justify">
+                    สำนักศาสนศึกษาวัดมัชฌิมาวาส ได้ก่อตั้งขึ้นเพื่อเป็นศูนย์กลางการศึกษาพระปริยัติธรรม
+                    ทั้งแผนกธรรมและแผนกบาลี โดยมีเป้าหมายในการพัฒนาบุคลากรทางพระพุทธศาสนาให้มีความรู้
+                    ความเข้าใจในหลักธรรมอย่างถูกต้อง และสามารถนำไปปฏิบัติและเผยแผ่ได้อย่างมีประสิทธิภาพ
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-6">
+                <div>
+                    <h4 class="font-bold text-gold border-b border-gold/30 mb-2">วิสัยทัศน์</h4>
+                    <p class="text-sm text-stone-600">มุ่งมั่นสร้างศาสนทายาท ผู้ทรงปริยัติ ปฏิบัติชอบ และเป็นหลักชัยแก่พุทธบริษัท</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gold border-b border-gold/30 mb-2">พันธกิจ</h4>
+                    <p class="text-sm text-stone-600">จัดการศึกษาอย่างมีมาตรฐาน สนับสนุนปัจจัยการเรียนรู้ และส่งเสริมงานวิชาการทางธรรม</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================================
+     SECTION: Academics
+     =================================================== -->
+<section id="academics" class="bg-stone-100 section-padding">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-brown inline-block border-b-2 border-gold pb-2 uppercase tracking-wide">
+                หลักสูตรการศึกษา
+            </h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- แผนกธรรม -->
+            <div class="card p-8">
+                <h3 class="text-xl font-bold mb-4 text-brick">แผนกธรรม</h3>
+                <ul class="space-y-2 text-stone-700">
+                    <li>นักธรรมชั้นตรี</li>
+                    <li>นักธรรมชั้นโท</li>
+                    <li>นักธรรมชั้นเอก</li>
+                </ul>
+            </div>
+            <!-- แผนกบาลี -->
+            <div class="card p-8">
+                <h3 class="text-xl font-bold mb-4 text-brick">แผนกบาลี</h3>
+                <ul class="space-y-2 text-stone-700">
+                    <li>ประโยค ๑-๒</li>
+                    <li>ประโยค ป.ธ. ๓</li>
+                    <li>ประโยค ป.ธ. ๔</li>
+                </ul>
+            </div>
+            <!-- ตารางเรียน -->
+            <div class="card p-8">
+                <h3 class="text-xl font-bold mb-4 text-brick">ตารางเรียนและปฏิทิน</h3>
+                <p class="text-stone-700 mb-6">ตารางการเรียนการสอนรายวันและกำหนดการสอบวัดผลประจำปีการศึกษา</p>
+                <button class="w-full py-2 border border-gold text-gold hover:bg-gold hover:text-white transition rounded">
+                    ดูตารางการศึกษา
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================================
+     SECTION: Resources (with AI Features)
+     =================================================== -->
+<section id="resources" class="section-padding max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-brown inline-block border-b-2 border-gold pb-2 uppercase tracking-wide">
+            คลังความรู้และสื่อการสอน
+        </h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-12">
+        <!-- เอกสาร PDF -->
+        <div>
+            <h3 class="text-xl font-bold mb-6 border-l-4 border-brick pl-3">ดาวน์โหลดเอกสาร (PDF)</h3>
+            <div class="space-y-4">
+
+                <!-- ✅ เพิ่มเอกสารใหม่: copy block นี้ แล้วแก้ data-summary-topic และชื่อ -->
+                <div class="p-4 bg-white shadow-sm rounded border border-stone-200">
+                    <div class="flex items-center justify-between">
+                        <span class="text-stone-700 font-bold">คู่มือเตรียมสอบนักธรรมชั้นตรี</span>
+                        <a href="#" class="text-brick hover:underline">ดาวน์โหลด</a>
+                    </div>
+                    <button data-summary-topic="คู่มือเตรียมสอบนักธรรมชั้นตรี"
+                            class="mt-2 text-xs bg-stone-100 px-2 py-1 rounded text-gold border border-gold/30 hover:bg-gold hover:text-white transition">
+                        ✨ AI สรุปใจความสำคัญ
+                    </button>
+                </div>
+
+                <div class="p-4 bg-white shadow-sm rounded border border-stone-200">
+                    <div class="flex items-center justify-between">
+                        <span class="text-stone-700 font-bold">หลักไวยากรณ์บาลีพื้นฐาน</span>
+                        <a href="#" class="text-brick hover:underline">ดาวน์โหลด</a>
+                    </div>
+                    <button data-summary-topic="หลักไวยากรณ์บาลีพื้นฐาน"
+                            class="mt-2 text-xs bg-stone-100 px-2 py-1 rounded text-gold border border-gold/30 hover:bg-gold hover:text-white transition">
+                        ✨ AI สร้างเทคนิคการจำ
+                    </button>
+                </div>
+            </div>
+
+            <!-- AI Result Box -->
+            <div id="ai-summary-result" class="hidden mt-6 p-4 bg-gold/5 border border-gold/20 rounded-lg text-stone-700 text-sm">
+                <div class="flex justify-between mb-2">
+                    <span class="font-bold text-gold">ผลลัพธ์จาก AI ✨ — <span id="summary-topic"></span></span>
+                    <button id="summary-close" class="text-stone-400 hover:text-red-500">ปิด</button>
+                </div>
+                <div id="summary-content" class="italic">กำลังประมวลผล...</div>
+            </div>
+        </div>
+
+        <!-- วิดีโอ -->
+        <div>
+            <h3 class="text-xl font-bold mb-6 border-l-4 border-brick pl-3">สื่อวิดีทัศน์การสอน</h3>
+            <div class="h-64 placeholder-image rounded-lg mb-4">[ พื้นที่แสดงวิดีโอ ]</div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================================
+     SECTION: Contact
+     =================================================== -->
+<section id="contact" class="section-padding max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+        <h2 class="text-3xl font-bold text-brown inline-block border-b-2 border-gold pb-2 uppercase tracking-wide">
+            ติดต่อเรา
+        </h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-12">
+        <div class="md:col-span-2">
+            <div class="h-80 placeholder-image rounded-lg shadow-inner">[ แผนที่วัดมัชฌิมาวาส ]</div>
+        </div>
+        <div class="space-y-6">
+            <!-- บัญชีรับบริจาค — แก้ไขที่นี่ -->
+            <div class="p-6 bg-brown text-white rounded-lg shadow-lg">
+                <h4 class="text-xl font-bold mb-3 text-gold">สนับสนุนการศึกษา</h4>
+                <p class="text-sm mb-4">ร่วมทำบุญสนับสนุนภัตตาหารและทุนการศึกษาแก่ภิกษุสามเณร</p>
+                <div class="bg-white/10 p-3 rounded text-sm font-mono">
+                    ธนาคาร: กรุงไทย<br>
+                    เลขบัญชี: XXX-X-XXXXX-X
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ===================================================
+     COMPONENT: AI Chat Widget
+     แก้ไข System Prompt ได้ที่ js/chat.js
+     =================================================== -->
+<div id="ai-chat-widget">
+    <button id="ai-chat-toggle"
+            class="bg-gold text-white p-4 rounded-full shadow-2xl hover:bg-yellow-600 transition flex items-center justify-center">
+        <span class="mr-2">✨ ถามปัญหาธรรม</span>
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+        </svg>
+    </button>
+    <div id="ai-chat-window">
+        <div class="bg-gold p-4 text-white font-bold flex justify-between items-center">
+            <span>✨ AI ผู้ช่วยสอนธรรมะ</span>
+            <button id="ai-chat-close" class="hover:text-stone-200">✕</button>
+        </div>
+        <div id="ai-messages">
+            <div class="ai-msg ai-msg-bot">เจริญพร มีเรื่องสงสัยในบทเรียนหรือหลักธรรมข้อใด สอบถามอาตมา (AI) ได้เลย</div>
+        </div>
+        <div class="p-3 border-t flex">
+            <input type="text" id="ai-input" placeholder="พิมพ์คำถามที่นี่..."
+                   class="flex-grow p-2 border rounded-l-md outline-none focus:border-gold">
+            <button id="ai-send" class="bg-gold text-white px-4 rounded-r-md hover:bg-yellow-600 transition">ส่ง</button>
+        </div>
+    </div>
+</div>
+
+
+<!-- ===================================================
+     Footer
+     =================================================== -->
+<footer class="bg-dark-brown text-stone-300 py-10 border-t-4 border-gold">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-gold font-bold text-xl mb-4 font-heading">สำนักศาสนศึกษาวัดมัชฌิมาวาส</h2>
+        <p class="text-sm">© ๒๕๖๗ สงวนลิขสิทธิ์ข้อมูลโดยสำนักศาสนศึกษาวัดมัชฌิมาวาส</p>
+    </div>
+</footer>
+
+
+<!-- ===================================================
+     Scripts — โหลดท้ายสุดเพื่อไม่บล็อก HTML render
+     type="module" ทำให้ import/export ทำงานได้
+     =================================================== -->
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>

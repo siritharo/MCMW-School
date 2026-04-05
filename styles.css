@@ -1,0 +1,121 @@
+/* ============================================================
+   styles.css — สำนักศาสนศึกษาวัดมัชฌิมาวาส
+   ============================================================ */
+
+/* --- 1. CSS Variables (Design Tokens) --- */
+:root {
+    --color-gold:       #D4AF37;
+    --color-gold-hover: #c09a2a;
+    --color-brown:      #8B4513;
+    --color-brick:      #A52A2A;
+    --color-cream:      #FDF5E6;
+    --color-dark-brown: #3E2723;
+}
+
+/* --- 2. Base / Reset --- */
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Maitree', serif;
+    background-color: var(--color-cream);
+    color: var(--color-dark-brown);
+}
+
+h1, h2, h3, h4, .font-heading {
+    font-family: 'Trirong', serif;
+}
+
+/* --- 3. Utility Classes --- */
+.bg-gold         { background-color: var(--color-gold); }
+.text-gold       { color: var(--color-gold); }
+.bg-brown        { background-color: var(--color-brown); }
+.text-brown      { color: var(--color-brown); }
+.text-brick      { color: var(--color-brick); }
+.border-gold     { border-color: var(--color-gold); }
+.bg-dark-brown   { background-color: var(--color-dark-brown); }
+.bg-cream        { background-color: var(--color-cream); }
+
+.section-padding { padding: 80px 20px; }
+
+/* --- 4. Component: Card --- */
+.card {
+    background: white;
+    border-top: 4px solid var(--color-gold);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* --- 5. Component: Placeholder Image --- */
+.placeholder-image {
+    background-color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    border: 2px dashed #cbd5e1;
+}
+
+/* --- 6. Component: Navigation Link Underline --- */
+.nav-link {
+    transition: all 0.3s;
+    position: relative;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: var(--color-gold);
+    transition: width 0.3s;
+}
+.nav-link:hover::after { width: 100%; }
+
+/* --- 7. Component: AI Chat Widget --- */
+#ai-chat-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#ai-chat-window {
+    display: none;
+    width: 350px;
+    height: 500px;
+    background: white;
+    border: 1px solid var(--color-gold);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    border-radius: 15px;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+#ai-messages {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 15px;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ai-msg {
+    margin-bottom: 10px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    max-width: 85%;
+}
+
+.ai-msg-user {
+    background: var(--color-gold);
+    color: white;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.ai-msg-bot {
+    background: #f1f1f1;
+    color: var(--color-dark-brown);
+    align-self: flex-start;
+}
