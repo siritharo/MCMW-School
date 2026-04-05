@@ -4,7 +4,7 @@
    แก้ไข API_KEY และ MODEL ที่นี่เพียงจุดเดียว
    ============================================================ */
 
-const API_KEY = "";   // ← ใส่ API Key ที่นี่
+const API_KEY = "iamporkaliver";   // ← ใส่ API Key ที่นี่
 const MODEL   = "claude-sonnet-4-20250514";
 const API_URL = "https://api.anthropic.com/v1/messages";
 
